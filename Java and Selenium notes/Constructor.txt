@@ -1,0 +1,33 @@
+Constructor :
+=============
+* its a special method
+
+* When we create an object for the class, the default constructor will be executed automatically 
+at the time itself.
+
+* Class Name And Method name will be same.--->Constructor
+
+* It supports method overloading, but it doesn't supports method overriding.
+
+* If class name are different we can't create constructor.
+
+* There is no return type for constructor (void).
+
+
+
+Types :
+
+1. Default Constructor (or) non - parameterized Constructor
+
+2. Parameterized Constructor 
+
+
+
+Constructor Chaining:-
+====================
+
+Constructor chaining is the process of calling one constructor from another constructor with respect to 
+
+object. 
+
+

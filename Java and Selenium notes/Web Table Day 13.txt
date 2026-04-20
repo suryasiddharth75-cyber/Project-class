@@ -1,0 +1,44 @@
+Web Table:
+-----------
+
+A table that is present in a webpage is called as webtable.
+
+Static Web Table:
+Dynamic Web Table:
+
+Syntax:
+--------
+
+All data : //table/tbody/tr/td
+
+Row data : //table/tbody/tr[index]/td
+
+Column data : //table/tbody/tr/td[index]
+
+particular data : //table/tbody/tr[index]/td[index]
+
+
+<table>
+ <thead>
+  <tr>
+   
+ <th>data</th>
+ <td>data</td>
+ <th>data</th>
+   
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+ <td>data</td>
+ <td>data</td>
+ <td>data</td>
+
+  </tr>
+ </tbody>
+   
+
+
+
+
+

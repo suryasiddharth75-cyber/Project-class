@@ -1,0 +1,108 @@
+Array :
+=======
+
+        * Storing a Multiple values in a single variable.
+
+	* It is a non-primitive datatype.
+         
+        * Array is index based.
+
+
+ 
+
+
+Types of Array:
+==============
+
+Single Dimension Array
+
+Two Dimension Array
+
+Syntax :
+========
+
+1.non-Literal ---->Datatype varname [] = new Datatype [length];
+
+2. Literal -----> Datatype varname [] = {values};
+
+
+1.Non-Literal:
+
+
+DataType variableName [] = new DataType [length];
+
+eg: int  a [] = new int [3];
+
+eg: String name [] = new String [5];
+
+name [0] = "raji";
+
+[3] ----> We Give Length
+
+
+literal:
+
+Datatype variablename[] = {values};
+
+int a [] = {67,8,0,2,};
+		
+String name [] = {"raji","gayu","amma"}
+length : 1 2 3 
+index :   0 1 2
+
+
+features :
+===========
+
+It is Index Based.
+
+index Starts From 0 to n-1 
+
+where n = Length-1--->index value
+
+
+Dis Advantages :
+=================
+
+It Will Support Similiar DataType.
+
+It Has Fixed Length.
+
+It Has High Memory Wastage ....
+
+But It can be Overcome By Collection.
+
+
+Notes :
+==========
+
+*If we not initialize the value, the default value of the given datatype will be printed.
+
+*If we give duplicate values and override the index the last value will be printed.
+
+
+
+Multidimensional Array -2D
+=======================
+
+* A multidimensional array is an array of arrays.
+* It has a matrix format.
+
+Non- literal -Syntax:
+==========
+
+Datatype variableName [][]   =  new Datatype[row-length][col-length]; 
+
+literal Syntax:
+=============== 
+                                                         0          1        2
+Datatype variableName [][]  = {{0,1,2},
+                               {0,1,2}, 
+                               {0,1,2},
+                                 {}};
+
+
+
+int b;
+
+

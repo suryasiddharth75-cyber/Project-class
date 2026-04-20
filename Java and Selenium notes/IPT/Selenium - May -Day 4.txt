@@ -1,0 +1,248 @@
+Dynamic X - Path : 
+
+//dependentRelativeX-Path//Target(Relation):: Target RelativeX-Path
+		
+preceding 
+
+preceding-sibling
+
+parent 
+ 
+ancestor
+
+following  
+
+following-sibling
+
+child
+
+descendant
+
+************************************************************************************************************
+
+Screenshot : 
+
+Jar files:
+
+Apache common io jar file. 2.8.0
+
+A Screenshot in selenium web driver is used for bug analysis.
+
+TakesScreenshot  (Interface) 
+
+TakesScreenshot ts = (TakesScreenshot) driver;   // ----> narrowing type casting
+
+File source = ts.getScreenshotAs(OutputType.FILE);
+
+File destination = new File("path\\name.format");
+
+FileUtils.copyFile(source, destination);
+
+
+************************************************************************************************************
+Thread.sleep(5000); // static wait //Local wait
+
+Wait or Synchronization // dynamic wait  // Global wait
+------------------
+Implicit wait :
+
+		It will tell to the webdriver to wait for a certain time 
+		before throwing no such element exception.
+		It will Execute the each and every line of over all the Class.
+
+Syntax :  
+
+	driver.manage().timeouts().implicitlywait(30, TimeUnit.SECONDS); - Selenium 3
+
+	driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(30)); - Selenium 4
+***********************************************************************************************
+Explicit wait :
+
+		It will tell to the webdriver to wait for a certain conditions (or) maximum time before 
+
+		throwing Element not visible exception, visibilityOfElementLocated, elementToBeClickable, elementToBeSelected.
+	
+Syntax :  
+
+	//class
+
+WebDriverWait wait = new WebDriverWait (driver,30);
+
+	wait.until(ExpectedConditions.visibilityOf(element)); - Selenium 3
+
+WebDriverWait w = new WebDriverWait(driver, Duration.ofSeconds(20));
+
+	w.until(ExpectedConditions.elementToBeClickable(findElement)); - Selenium 4
+
+***********************************************************************************************
+Fluent wait : 
+
+		it will tell to the webdriver to wait for a condition as well as frequency.
+
+		Frequency -> Regular interval of time.
+
+Syntax : 
+
+	Wait wait1 = new FluentWait(driver)
+
+					    .withtimeout(30, Timeunit.SECONDS)
+
+					    .pollingEvery(10, Timeunit.SECONDS)
+
+					    .ignoring(Exception.class);
+************************************************************************************************************************************
+		
+Differences : 
+
+Implicit wait   				        Explicit wait 
+
+
+Applicable for all Elements                             Applicable for only specified element
+
+
+No need to specify “Expected Conditions”                Must always specify “Expected Conditions” on the element to be located
+on the element to be located
+
+
+Most effective when used in a test case in 		Most effective when used elements are taking a long time to load. 
+which the elements are located with the time            Also useful for verifying property of the element, such as
+frame specified in implicit wait			visibilityOfElementLocated, elementToBeClickable, elementToBeSelected. 
+
+************************************************************************************************************************************
+
+Alert: 
+
+	It is a interface.
+
+	in a web page non-inspect popup called alert.
+
+Types : 
+
+	Simple alert 
+
+	Confirm alert 
+
+	Prompt alert 
+
+
+If alert is present we must switch to that alert.
+
+driver.switchTo().alert();
+
+Alert Methods : 
+
+		accept()
+
+		dismiss()
+
+		sendKeys()
+
+		getText()
+
+Simple Alert : 
+
+		It displays some information (or) warning in screen 
+
+      It has a popup of [ok] button
+
+		This popup has only a accept for ok button.
+
+Confirm Alert :
+
+		It has a popup of both accept [ok] and dismiss [cancel] button .
+
+		We use accept for ok button.
+
+		We use dismiss for cancel button.
+		
+Prompt Alert :
+
+		it shows a message asking the user to send input 
+
+		After it returns the text we use accept for ok button or dismiss for cancel button.
+
+************************************************************************************************************************************
+
+Frame : 
+
+	It will have separate html Dom structure within the page.
+
+	we have to switch to the frame ---- like window and alert.
+
+	tagname => iframe
+
+There are 2 types
+
+1 single frame
+2 multiple frame
+
+//iframe --> To find how many frames present in our web page.
+
+driver.switchTo().frame(element);
+
+//To get back from the frame
+
+driver.switchTo().defaultcontent();
+
+Types : 
+
+	index
+
+	id (or) name
+
+	webelement
+
+
+parentframe : 
+
+	    From child frame to parent frame.(to outer)
+
+defaultcontent : 
+
+	    From frame to the main page. (application)	   
+
+************************************************************************************************************************************
+
+CSS Selector:
+
+* •	It is easier to learn/understand
+* •	Typically, faster than Xpath.
+* •	It is used a lot on the development side to style web pages.
+* •	we can find / select HTML elements on the basis of their id /class / attributes
+* • 	We Can't use index in CSS Selector.
+
+Locate by ID
+	syntax:
+	tag#id(or)#id
+Ex:	input#lst-ib
+
+Locate by class:
+	syntax:
+	tag.className
+Ex:	input.gsfi
+
+Locate by Name or any attribute:
+	syntax:
+	tagName[att.name='att.value']
+	or
+	[att.name='att.value']
+EX: 	[name='q']
+
+*****************************************************************************************************************************
+Chrome Options
+
+Syntax for Chrome Options:
+
+ChromeOptions options = new ChromeOptions();
+
+Maximize   ->  "--start-maximized"
+
+Extension Disable  -> "--disable-extension"
+
+Popup block   ->  "--disable-popup-blocking"
+
+incognito mode ->  "--incognito"
+
+headless browser ->  "--headless"
+
+************************************************************************************************************************************

@@ -1,0 +1,54 @@
+String :
+========
+
+* Collection Of Group Of Words Or Special Characters Must Enclosed With in The Double Quotes.
+
+* It is a Index Based.
+
+* it is a non-primitive datatype also.
+
+
+String Functions Or Manipulation or Methods :-
+=========================================
+
+String s = "Welcome To Java";
+String s1 = "welcome To java";
+
+s.length()
+
+s.equals()
+
+s.equalsIgnoreCase()
+
+s.toUpperCase()
+
+s.toLowerCase()
+
+s.startsWith()
+
+s.endsWith()
+
+s.contains()
+
+s.indexOf()  //----> value
+
+s.lastIndexOf() //----> value
+
+s.charAt() //---> index
+
+s.replace()
+
+s.subString()
+
+s.isEmpty()
+
+s.split()
+
+s.trim()
+
+
+
+
+
+
+

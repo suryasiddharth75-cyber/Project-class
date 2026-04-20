@@ -1,0 +1,246 @@
+SELENIUM - AUTOMATION TESTING TOOL
+
+Selenium is basically used to automate the testing across various web browsers. 
+It supports various browsers like Chrome, Mozilla Firefox, Safari, 
+and Edge, and you can very easily automate browser testing across these browsers using Selenium WebDriver
+
+
+
+Selenium Components/Suites:
+
+1. Selenium IDE
+2. Selenium RC
+3. Selenium WebDriver
+4. Selenium Grid
+
+***********************************************************************************************
+
+
+WebDriver Methods:
+
+driver.manage().window().maximize();
+
+Navigation methods:
+
+driver.navigate().to(“xxx”); 
+
+  -> it will navigate to the next url.
+
+driver.navigate().back(); 
+
+  -> it back from the current page.
+
+driver.navigate().forward();
+
+  -> it forward to the next page.
+
+driver.navigate().refresh(); 
+
+  -> it refresh the site.
+
+driver.quit();
+
+  -> it will terminate the entire browser session
+
+driver.close();
+
+   -> it will close the current active window
+
+WebDriver Methods: 
+
+get ---> Launch the particular url
+
+getTitle ---> to get the current title of the site
+
+getCurrentUrl---> to get the current url of the site
+
+* 1  get() 
+
+* 2  getTitle() 
+
+* 3  getCurrentUrl() 
+
+* 4  getPageSource() 
+
+* 5  findElement() 
+
+* 6  findElements() 
+
+* 7  getWindowHandle() 
+
+* 8  getWindowHandles() 
+
+* 9  switchTo()  
+
+* 10  manage() 
+
+* 11  navigate() 
+
+* 12  close() 
+
+* 13  quit()    
+
+***********************************************************************************************
+
+WebElement Methods : 
+
+		sendKeys() ---> we pass the input values.
+
+		click()  ---->  to click on the webelement
+
+		getText()  ----> to get the text of the webelement is present in application.
+
+		getAttribute() :  
+
+		   		refName.getAttribute ("value") ----> input value that we passed into a textBox.
+
+		   		refName.getAttribute (" A.name") ----> return attributeValue
+
+
+	  	isDisplayed() ---> to check whether an element is visible (or) available in page.
+
+		isEnabled() ----> to check whether an element is editable (or) clickable
+
+		isSelected() ---> To Check whether an element is selected (or) not.
+
+
+		clear()  ---> it will clear the passed data.
+		
+		submit() --> Tag Name must be Button.
+
+
+findElement : it will return single webelement
+
+	      its return type is WebElement.
+
+	      when the element is not available on the page, findElement method throws a NoSuchElementException. 
+
+findElements : it interact with multiple webelement
+
+	       its return type is List<WebElement> .
+
+	       when the element is not available on the page findElements method returns an empty list []. 
+
+
+
+***********************************************************************************************
+Locators : 
+
+          id 
+
+	  name 
+
+	  className
+
+	  x-path --> Relative / Absolute / Dynamic
+
+	  CSS selector 
+
+	  tagName
+
+	  Link Text
+
+	  Partial Link Text
+
+
+</html>
+
+
+tagName must be in pink colour.
+
+attributeName must be in orange colour.
+
+attributeValue must be in blue colour.
+
+Text must be in black colour.
+
+
+X-Path : 
+
+	Absolute x-path
+
+	Relative x-path
+
+        Dynamic x-path
+
+	
+Relative x-path : 
+
+		 it starts with double forward slash ( // ).
+
+		 it will Start from middle of the DOM Structure or html Page.
+
+Syntax : 
+
+	//tagName [@attributeName = 'attributeValue'] --> Basic 
+
+	//tagName [contains(@attributeName,'attributeValue')]
+
+	
+	//tagName[text()='full text']
+
+  
+   //tagName[contains(text(),'half of the text')]
+    
+	
+	(//tagName[@attributeName='attributeValue'])[index]
+
+
+startsWith 
+
+https://m.rediff.com/      
+
+// name="name8f094f21"
+// name="name4a3dee47"
+
+//tagName[starts-with(@attributeName,'attributeValue')]
+
+//tagName[starts-with(text(),'display text')]
+
+
+endsWith
+
+// name="6d4bc254name"
+
+//tagName[ends-with(@attributeName,'attributeValue')]
+
+***********************************************************************************************
+
+Absolute X-Path : 
+
+
+		It starts with single forward slash ( / )
+
+		It starts from the root node of the  html tag or Dom Structure.
+
+/html/body/div[1]/div[1]/div[1]/div/div/div/div[2]/div/div[1]/form/div[1]/div[1]/input
+		
+************************************************************************************************************
+
+Dynamic X - Path : 
+
+//dependentRelativeX-Path//Target(Relation):: Target RelativeX-Path
+		
+preceding 
+
+preceding-sibling
+
+parent 
+ 
+ancestor
+
+following  
+
+following-sibling
+
+child
+
+descendant
+
+
+//*[@class="product-discountPercentage"]//parent::div[@class="product-price"]//parent::div[@class="product-productMetaInfo"]
+
+
+Space Text() X-Path Syntax
+
+//tagname[normalize-space()='Full of the text']

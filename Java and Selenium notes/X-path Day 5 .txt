@@ -1,0 +1,177 @@
+Locators : 
+
+	  Using Locators To Find The WebElement.
+
+	  Locators Are Present In By (abstract class).
+
+
+Document Object Model ( DOM ) 
+
+In DOM  
+
+<html> 
+<Head> Tiltle </Head>
+<Body>
+<li>,<tr>,<td>,<th><table>,<input>,<a>,<br>,
+<ul>,<ol>,<iframe>,<img>,<p>,<button>,<option>
+<center>,<form>,<label>,<link>,<script>,<div>
+
+	<tagName attributeName = " attributeValue"/>  <button id="button" name="button">
+
+	<tagName Create An Account />
+</Body>
+</html>
+
+
+tagName Must Be In Pink Color.
+
+attributeName must be in Orange Color.
+
+attributeValue must be in Blue Color.
+
+Text must be in Black Color.
+
+***********************************************************************************************************************************************************************
+
+
+Locators : 
+
+          id
+
+	  name 
+
+	  className
+
+	  tagName
+
+	  Link Text
+
+	  Partial Link Text
+
+          Xpath
+      
+          CSS selector
+
+***********************************************************************************************	
+X-Path :
+=========
+
+* Xpath in selenium is an XML path used for navigation through the HTML structure of the page.
+
+* It is a syntax or language for finding any element on a webpage using XML path expression.
+
+Types:
+--------
+	1. Relative x-path
+
+        2. Absolute x-path
+
+
+Why we can use XPath?
+
+1. If id, name and class is not present.
+2. If id, name and class are changing dynamically.
+3. Find element using text
+
+
+	
+Relative x-path : ---> //
+
+                 Relative XPath starts from the middle of the HTML DOM Structure
+
+		 It starts with double forward slash (//).
+
+                 It can search elements anywhere on the webpage.
+
+	
+1. Basic Xpath:
+-------------------
+
+XPath using the list of attributes such as id, name or class name etc.
+	 
+Syntax : 
+-------------
+
+       //tagName[@attributeName = 'attributeValue']
+
+       (Eg): //input[@type='text']
+
+        //-> to select the Node
+        tagname -> tagname of the node
+        @--> to select the particular attribute
+        AttributeName --> Name of the attribute
+        Attribute value --> value of the provided attribute
+  
+        shortcut ---> Ctrl+F
+     
+        It should return as [1 of 1]
+
+2. XPath with text:
+---------------------
+
+* To locate based on text of a webelement.
+
+Syntax : 
+-------------
+
+        //tagName[text()='full text']
+
+
+3. XPath text & contains:
+---------------------------
+
+* To locate elements based on partial text using contains and text() method.
+
+Syntax:
+------------
+
+       //tagName[contains(text(),'half of the text')]
+
+
+
+
+4. XPath contains:
+--------------------
+
+* The contains feature has an ability to find the element with partial value.
+
+* To shorten the Xpath value.
+
+Syntax:
+----------
+
+        //tagName[contains(@attributeName,'attributeValue')]
+
+       
+       	
+5. XPath with index:
+-----------------------
+
+* When XPath index or more, we use index to select the specific node using index value.
+	
+	
+Syntax:
+----------	
+
+         (//tagName[@attributeName='attributeValue'])[index]
+	
+
+
+***********************************************************************************************
+
+Absolute X-Path : 
+
+                It starts from root of the DOM structure, html tag
+
+		It starts with single forward slash ( / )
+
+		
+
+		
+************************************************************************************************************
+
+	1.//tagname[@attributename = 'attributevalue']
+        2.(//tagname[@attributename = 'attributevalue'])[index]
+        3.//tagname[text()='full text'] 
+        4.//tagname[contains(text(),'half of the text')]
+        5.//tagname[contains(@attributename,'attributevalue')]

@@ -1,0 +1,110 @@
+Control Flow Statements:
+--------------------------------
+
+1. Conditional (or) Selection Statements
+2. Switch Statements
+3. Looping (or) Iteration Statements
+4. Jump Statements 
+
+
+
+Conditional Statements 
+=====================
+1. if 
+2. else
+3. else if
+4. nested if
+
+
+
+1.  if:
+ 
+* It is used for the single statement
+* It is used to test the condition
+
+syntax:
+
+Initialization; //int a =10;
+
+ if (condition){
+// instructions
+}
+
+
+
+2.  else:
+
+* If the condition is satisfied in the first condition itself, then it will be print action performed in the begining. If it fails
+  then statement given in the else gets printed.
+
+if (Condition){
+// Instructions
+}
+else{
+// Instructions
+}
+
+
+
+
+
+3. else if:
+
+* It helps to run a specific block of a program if the condition is true or else, it will check other conditions.
+
+if(condition-1){
+//Instructions
+}
+else if (Condition -2)
+{
+//Instructions
+}else if(condition-3)
+{
+//Instructions
+}else
+{
+//instructions
+}
+
+
+
+4. Nested if:
+------------------
+* A if contains another if, is known as Nested if.
+
+
+Syntax:
+------------
+
+if(condition){  //Outer if
+
+if(condition){ // Inner if
+
+
+//print statement
+
+}
+else{
+
+//print statement
+
+}
+
+}
+else{
+
+//print statement
+
+
+}
+
+
+
+
+
+
+
+
+
+
+

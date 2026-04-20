@@ -1,0 +1,26 @@
+Operators:
+===========
+Operators are special symbols that perform specific operations on variables and values.
+
+
+Types:
+=======
+    1. Arithmetic Operators
+    2. Relational Operators
+    3. Logical Operators
+
+1. Arithmetic Operators:
++, *, -,  /,  %
+
+2. Relational Operators:
+==, !=,  <,  >, >=  <=,  3!=3
+
+
+3. Logical Operators:  ((5!=3) || (1==10))  (5!=3 && 9==10)
+
+&&,  Logical AND   ---> Both conditions are satisfied.       
+||,    Logical OR     ---> Either one of the conditions will be satisfied.
+!, Logical NOT  ---> It reverse the result, If the result is true, it will change false. (!(9==9))
+
+
+

@@ -1,0 +1,217 @@
+                                                                        JAVA Introduction                                                                  
+                                                                    ---------------------------
+1. What is Java? 
+    ============
+-> Java is a Simple programming language.
+-> Writing, compiling and debugging is easy.
+-> It can be reused.
+
+
+2. History of java :-
+    ===============
+->James Gosling initiated the Java language,project in June 1991.
+->Firstly, it was called "Greentalk" by James Gosling.
+->After that, it was called Oak and was developed as a part of the Green project.
+->Oak is a symbol of strength and chosen as a national tree of many countries like/ /the U.S.A., France.   --> OAK Industries
+->In 1995, Oak was renamed as "Java".
+->SunMicrosoftSystem-->Currently Own by Oracle 
+
+
+3. Java features (or) importance of java (or) why we go for java?
+    =====================================================
+-> Open source (free of cost)
+-> Secured (virtual firewall between application and 
+computer)
+-> Multi Tasking – (different task can be completed  10 + 5 
+                                                     10 - 5
+a time)
+    Multi-Threading – (more task can be completed at a time)
+-> Platform independent ----> Supports all OS [windows, Mac, Linux]
+    Java compiler converts source code into byte code, it can be executed in any platform
+-> Portable (write ¬once run anywhere) WORA CORA -- compile run any where
+
+
+4. Java architecture:-
+    =================
+JDK:
+ 
+-> JDK Means Java Development Kit
+-> Whenever if we want to run or develop a Program in java, jdk is essential.
+-> JDK version 1.0 to 1.25
+-> Latest Version  1.25,
+-> Stand version is 1.8, 1.11, 1.17, 1.21  --> LTS (Long Term Support)
+
+JRE:
+ 
+-> JRE Means Java Runtime Environment
+-> It contains predefined  library files (.class files)
+
+JVM: 
+
+-> JVM Means Java Virtual Machine
+-> It is  mainly used for memory allocation 
+-> it is not physically exists.
+
+
+JDK = JRE + JVM
+
+
+
+
+4. Tools:IDE 
+    =====
+-> Notepad 
+-> Netbeans       -  Paid tool
+-> Eclipse          -  User friendly write, save, run.
+-> J developer    -  Oracle
+-> RAD              -  IBM
+
+
+
+
+5. OOPS: 
+    ======  
+(Object Oriented Programming Structure/System)
+
+
+OOPS is method of implementation in which program is organised as collection of Class, method and object.
+Project(Title) -> Package -> Class -> Method -> Object
+
+
+6. Coding standards:
+    ================
+There are two types of coding standards:
+•	Pascal Standard
+•	Camel Standard
+
+PASCAL: Every words First Letter must be in Capital
+Eg: Employee_Name, EmployeeName- (used in Project name and class name)
+
+CAMEL: Except first word, remaining words First letter must be Capital. 
+Eg: employee_Name, employeeDetails - (used in Object, method and variable)
+
+
+Package - No coding standard, Starts with (com.packagename  (or)  org.packagename)
+
+
+7.  Orders:-
+    =========
+ 
+                    *Project   ----> Collection of packages 
+                    *Package ----> Collection of Classes
+                    *Class       ----> Collection of methods, Variables, Object 
+                    *Method  ----> Set of actions / logic will be performed 
+                      1. User Defined Method (or) Sub Method       2. Main Method
+                    *Object    ----> It is used to call the method, runtime memoryallocation, 
+                                            Instance of class
+
+
+8.   Eclipse Project Creation:
+      ====================== 
+        File(Click) -> New -> JavaProject -> ProjectName(Pascal) -> Finish
+
+       Package Creation:
+
+	Src(R.C) -> New -> Package -> Name(com. or org.)  -> Finish
+
+        Src(R.C) -> New---> Class Creation:(Pascal format)-> Finish
+
+	
+     
+
+ Method Creation:
+==================
+       public  void method_Name(){     ()---> Parenthesis
+
+set of actions should be given
+
+}
+
+
+    Main Method:
+=================
+ 
+  public static void main (String[]args){    
+
+}
+
+ Object Creation:
+ ===============
+Syntax:
+
+Classname refName/objName = new classname();
+
+//calling method:
+
+
+ref.methodname();
+ 
+
+
+9.  Datatypes: 
+     ===========
+                 
+     There are Two types:
+
+                     1. Primitive
+                     2. Non Primitive
+
+                        
+
+•   Primitive  : - 
+                                       1. A variable can store only one value     byte a = 16;
+                                       2. Types :                   8 types….byte, short, int, long, float, double, char, boolean.
+
+•   Non Primitive 
+ 
+                                       1. A variable can store group of values.    int  a = 23, 34, 56, 67
+                                       2. Types :                                2 types : Array and String.
+   1 bit ==>01
+   8bit == 1byte
+
+
+                                                                                                    1 byte = 8 bits
+
+                                DATA TYPE	                                  MEMORY SIZE	                                DEFAULT VALUE	                                 WRAPPER CLASS
+                               ------------------                                        ---------------------                                  ------------------------                                        -----------------------------  
+                                   byte	                                                 1 byte (8)	bits                                       0	                                                                    Byte
+                                  short	                                                 2 bytes	                                                     0	                                                                  Short
+                                    int	                                                 4 	                                                             0	                                                                 Integer
+                                  long	                                                 8 	                                                             0L	                                                            Long
+                                  float(upto 6 digits)	                                 4 	                                                           0.0f	                                                            Float
+                                double(upto to 15 digits)	                         8 	                                                           0.0	                                                        Double
+                                  char	                                                 2	                                                             -	                                                                Character
+                                boolean	                                                1 bit	                                                        false	                                                         Boolean
+
+
+Syntax:
+
+             Datatype  variableName/ref.name = Value;
+
+                        eg:-      byte age_3 = 100;          //1age = 15;     --> Invalid
+                                     int  b   =  7600;
+                                    long t = 124578624534l;
+                                    float f = 7.369f;
+                                    char c = 'h';
+                                    boolean value = true;
+                                    byte b1 = 67;
+                                    short b2 = 34;
+                                    double c = 33333;
+
+
+Range of datatype:   -2^(n-1) to 2^(n-1)-1
+		
+               Eg:
+                             1.   byte :  1 byte = 8 bits
+                                    1(8)
+                                    n=8
+                                  
+                               Range Value   =    -128 to 127
+
+
+                             2. short : 2 bytes = 16 bits
+                                  2(8)
+                                  n=16 
+                                 -2^(16-1) to 2^(16-1)-1
+                               Range Value = -32,768 to 32,767                            
+                           

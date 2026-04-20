@@ -1,0 +1,36 @@
+JavaScript Executor: 	
+=====================
+
+•	JavaScriptExecutor is an Interface 
+•	It will allow us to execute JavaScript methods through Selenium webdriver
+•	In some place’s selenium can't be work at that time we use JavaScript to interact that Web element. 
+
+
+
+Syntax:
+--------
+
+JavascriptExecutor js = (JavascriptExecutor) driver; //narrowing typecasting
+js.executeScript(Script,Arguments);
+
+long h = 56789876543; //webdriver
+int i =(int)h; //javascriptExecutor
+syso(i)
+
+
+
+
+•	Script – This is the JavaScript that needs to execute.
+•	Arguments – It is the arguments to the script. It's optional.
+
+
+eg : 
+-----
+
+
+1.	js.executeScript("arguments[0].scrollIntoView();", WebElementName)
+
+2.	js.executeScript("window.scrollBy(0, 1000);")---> Scroll down - positive 
+3.	js.executeScript("window.scrollBy(0, -3000);") ----> Scroll up - negative
+4.	js.executeScript("arguments[0].click();", webelementname ) --->  click
+5.	js.executeScript("document.getElementById('some id').value='someValue';");   Value pass
